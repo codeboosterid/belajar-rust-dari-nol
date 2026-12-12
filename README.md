@@ -35,7 +35,8 @@ Daftar semua folder, urut sesuai kemunculannya di buku dan lengkap dengan subbab
 - Sebagian contoh **sengaja** tidak bisa dikompilasi, panic, atau memunculkan warning, karena buku
   sedang menunjukkan pesan error-nya. Folder seperti itu ditandai di kolom Catatan pada daftar folder.
 
-Kode untuk pembahasan latihan sengaja tidak disertakan. Coba kerjakan latihannya sendiri dulu.
+Kode jawaban latihan ada di folder `latihan/` pada setiap bab, misalnya `jilid-1/bab-04/latihan/`.
+Coba kerjakan latihannya sendiri dulu sebelum membukanya.
 
 ## Menemukan kesalahan?
 

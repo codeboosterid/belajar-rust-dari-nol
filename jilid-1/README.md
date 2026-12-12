@@ -1,6 +1,7 @@
 # Jilid 1 — Fundamental
 
 Daftar folder kode contoh per bab, beserta subbab tempat kode itu dibahas di buku.
+Kode jawaban latihan ada di folder `latihan/` tiap bab. Coba kerjakan latihannya sendiri dulu sebelum membukanya.
 
 ## Bab 1 — Memulai
 
@@ -8,6 +9,13 @@ Daftar folder kode contoh per bab, beserta subbab tempat kode itu dibahas di buk
 |---|---|---|
 | [`halo_dunia`](bab-01/halo_dunia) | 1.2 Halo, dunia! | dijalankan dengan `rustc`, bukan Cargo |
 | [`halo_cargo`](bab-01/halo_cargo) | 1.3 Halo, Cargo! |  |
+
+**Jawaban latihan**
+
+| Folder | Latihan | Catatan |
+|---|---|---|
+| [`latihan_1_1`](bab-01/latihan/latihan_1_1) | 1.1 | dijalankan dengan `rustc`, bukan Cargo |
+| [`latihan_1_2`](bab-01/latihan/latihan_1_2) | 1.2 |  |
 
 ## Bab 2 — Game Tebak Angka
 
@@ -25,6 +33,14 @@ Daftar folder kode contoh per bab, beserta subbab tempat kode itu dibahas di buk
 | [`tebak_angka.break`](bab-02/tebak_angka.break) | 2.5 Menebak berkali-kali dengan loop |  |
 | [`tebak_angka.2-5`](bab-02/tebak_angka.2-5) | 2.5 Menebak berkali-kali dengan loop |  |
 | [`tebak_angka.2-6`](bab-02/tebak_angka.2-6) | 2.5 Menebak berkali-kali dengan loop |  |
+
+**Jawaban latihan**
+
+| Folder | Latihan | Catatan |
+|---|---|---|
+| [`tebak_angka.latihan-2-1`](bab-02/latihan/tebak_angka.latihan-2-1) | 2.1 |  |
+| [`tebak_angka.latihan-2-2`](bab-02/latihan/tebak_angka.latihan-2-2) | 2.2 |  |
+| [`tebak_angka.latihan-2-3`](bab-02/latihan/tebak_angka.latihan-2-3) | 2.3 |  |
 
 ## Bab 3 — Konsep Dasar Pemrograman
 
@@ -71,6 +87,14 @@ Daftar folder kode contoh per bab, beserta subbab tempat kode itu dibahas di buk
 | [`perulangan.for`](bab-03/perulangan.for) | 3.5 Alur kontrol |  |
 | [`perulangan.rev`](bab-03/perulangan.rev) | 3.5 Alur kontrol |  |
 
+**Jawaban latihan**
+
+| Folder | Latihan | Catatan |
+|---|---|---|
+| [`suhu`](bab-03/latihan/suhu) | 3.1 |  |
+| [`fibonacci`](bab-03/latihan/fibonacci) | 3.2 |  |
+| [`anak_ayam`](bab-03/latihan/anak_ayam) | 3.3 |  |
+
 ## Bab 4 — Memahami Ownership
 
 | Folder | Subbab | Catatan |
@@ -104,6 +128,19 @@ Daftar folder kode contoh per bab, beserta subbab tempat kode itu dibahas di buk
 | [`kepemilikan.str`](bab-04/kepemilikan.str) | 4.3 Slice |  |
 | [`kepemilikan.array`](bab-04/kepemilikan.array) | 4.3 Slice |  |
 
+**Jawaban latihan**
+
+| Folder | Latihan | Catatan |
+|---|---|---|
+| [`kepemilikan.latihan-4-2`](bab-04/latihan/kepemilikan.latihan-4-2) | 4.2 | sengaja tidak bisa dikompilasi (E0502) |
+| [`kepemilikan.latihan-4-1`](bab-04/latihan/kepemilikan.latihan-4-1) | 4.1 | sengaja tidak bisa dikompilasi (E0382) |
+| [`kepemilikan.latihan-4-1-pinjam`](bab-04/latihan/kepemilikan.latihan-4-1-pinjam) | 4.1 |  |
+| [`kepemilikan.latihan-4-1-benar`](bab-04/latihan/kepemilikan.latihan-4-1-benar) | 4.1 |  |
+| [`kepemilikan.latihan-4-2-benar`](bab-04/latihan/kepemilikan.latihan-4-2-benar) | 4.2 |  |
+| [`kepemilikan.latihan-4-2-salah-urut`](bab-04/latihan/kepemilikan.latihan-4-2-salah-urut) | 4.2 |  |
+| [`kepemilikan.latihan-4-3`](bab-04/latihan/kepemilikan.latihan-4-3) | 4.3 |  |
+| [`kepemilikan.latihan-4-3-tanpa-if`](bab-04/latihan/kepemilikan.latihan-4-3-tanpa-if) | 4.3 | sengaja panic |
+
 ## Bab 5 — Struct: Mengelompokkan Data yang Berkaitan
 
 | Folder | Subbab | Catatan |
@@ -133,6 +170,16 @@ Daftar folder kode contoh per bab, beserta subbab tempat kode itu dibahas di buk
 | [`persegi_panjang.5-15`](bab-05/persegi_panjang.5-15) | 5.3 Method |  |
 | [`persegi_panjang.persegi`](bab-05/persegi_panjang.persegi) | 5.3 Method |  |
 | [`persegi_panjang.5-16`](bab-05/persegi_panjang.5-16) | 5.3 Method |  |
+
+**Jawaban latihan**
+
+| Folder | Latihan | Catatan |
+|---|---|---|
+| [`pengguna.latihan-5-1`](bab-05/latihan/pengguna.latihan-5-1) | 5.1 |  |
+| [`persegi_panjang.latihan-5-2`](bab-05/latihan/persegi_panjang.latihan-5-2) | 5.2 |  |
+| [`persegi_panjang.latihan-5-2-salah`](bab-05/latihan/persegi_panjang.latihan-5-2-salah) | 5.2 | sengaja tidak bisa dikompilasi (E0382) |
+| [`persegi_panjang.latihan-5-3`](bab-05/latihan/persegi_panjang.latihan-5-3) | 5.3 |  |
+| [`persegi_panjang.latihan-5-3-salah`](bab-05/latihan/persegi_panjang.latihan-5-3-salah) | 5.3 | sengaja tidak bisa dikompilasi (E0596) |
 
 ## Bab 6 — Enum dan Pattern Matching
 
@@ -164,6 +211,17 @@ Daftar folder kode contoh per bab, beserta subbab tempat kode itu dibahas di buk
 | [`koin.6-8`](bab-06/koin.6-8) | 6.3 Alur ringkas dengan if let dan let...else |  |
 | [`koin.6-9`](bab-06/koin.6-9) | 6.3 Alur ringkas dengan if let dan let...else |  |
 
+**Jawaban latihan**
+
+| Folder | Latihan | Catatan |
+|---|---|---|
+| [`lampu.latihan-6-1`](bab-06/latihan/lampu.latihan-6-1) | 6.1 |  |
+| [`lampu.tanpa-awalan`](bab-06/latihan/lampu.tanpa-awalan) | 6.1 | sengaja tidak bisa dikompilasi (E0170) |
+| [`pesan.latihan-6-2`](bab-06/latihan/pesan.latihan-6-2) | 6.2 |  |
+| [`jadi_angka.latihan-6-3`](bab-06/latihan/jadi_angka.latihan-6-3) | 6.3 |  |
+| [`jadi_angka.tanpa-trim`](bab-06/latihan/jadi_angka.tanpa-trim) | 6.3 |  |
+| [`jadi_angka.tanpa-return`](bab-06/latihan/jadi_angka.tanpa-return) | 6.3 | sengaja tidak bisa dikompilasi (E0308) |
+
 ## Bab 7 — Package, Crate, dan Module
 
 | Folder | Subbab | Catatan |
@@ -191,6 +249,16 @@ Daftar folder kode contoh per bab, beserta subbab tempat kode itu dibahas di buk
 | [`warung.7-21`](bab-07/warung.7-21) | 7.5 Memisahkan module ke file lain | sengaja tidak bisa dikompilasi (E0583) |
 | [`warung.7-22`](bab-07/warung.7-22) | 7.5 Memisahkan module ke file lain |  |
 | [`warung.7-22-pelayanan`](bab-07/warung.7-22-pelayanan) | 7.5 Memisahkan module ke file lain |  |
+
+**Jawaban latihan**
+
+| Folder | Latihan | Catatan |
+|---|---|---|
+| [`warung.latihan-7-1`](bab-07/latihan/warung.latihan-7-1) | 7.1 |  |
+| [`warung.latihan-7-2-galat`](bab-07/latihan/warung.latihan-7-2-galat) | 7.2 | sengaja tidak bisa dikompilasi (E0451) |
+| [`warung.latihan-7-2`](bab-07/latihan/warung.latihan-7-2) | 7.2 | ada warning |
+| [`warung.latihan-7-3`](bab-07/latihan/warung.latihan-7-3) | 7.3 | ada warning |
+| [`warung.latihan-7-3-galat`](bab-07/latihan/warung.latihan-7-3-galat) | 7.3 | sengaja tidak bisa dikompilasi (E0433) |
 
 ## Bab 8 — Koleksi Umum
 
@@ -231,6 +299,16 @@ Daftar folder kode contoh per bab, beserta subbab tempat kode itu dibahas di buk
 | [`koleksi.8-24`](bab-08/koleksi.8-24) | 8.3 Menyimpan pasangan kunci dan nilai dengan hash map |  |
 | [`koleksi.8-25`](bab-08/koleksi.8-25) | 8.3 Menyimpan pasangan kunci dan nilai dengan hash map |  |
 
+**Jawaban latihan**
+
+| Folder | Latihan | Catatan |
+|---|---|---|
+| [`median_modus`](bab-08/latihan/median_modus) | 8.1 |  |
+| [`pig_latin.benar`](bab-08/latihan/pig_latin.benar) | 8.2 |  |
+| [`pig_latin.salah`](bab-08/latihan/pig_latin.salah) | 8.2 | sengaja panic |
+| [`data_karyawan`](bab-08/latihan/data_karyawan) | 8.3 |  |
+| [`koleksi.urutan`](bab-08/latihan/koleksi.urutan) | 8.3 |  |
+
 ## Bab 9 — Menangani Error
 
 | Folder | Subbab | Catatan |
@@ -255,3 +333,12 @@ Daftar folder kode contoh per bab, beserta subbab tempat kode itu dibahas di buk
 | [`ip_tetap`](bab-09/ip_tetap) | 9.3 Kapan memakai panic! |  |
 | [`tebak_angka.rentang`](bab-09/tebak_angka.rentang) | 9.3 Kapan memakai panic! |  |
 | [`tebak_angka.9-13`](bab-09/tebak_angka.9-13) | 9.3 Kapan memakai panic! | sengaja panic |
+
+**Jawaban latihan**
+
+| Folder | Latihan | Catatan |
+|---|---|---|
+| [`latihan_9_1`](bab-09/latihan/latihan_9_1) | 9.1 | sengaja panic |
+| [`stok.latihan-9-2`](bab-09/latihan/stok.latihan-9-2) | 9.2 |  |
+| [`stok.tanpa-trim`](bab-09/latihan/stok.tanpa-trim) | 9.2 |  |
+| [`tebak_angka.latihan-9-3`](bab-09/latihan/tebak_angka.latihan-9-3) | 9.3 |  |
